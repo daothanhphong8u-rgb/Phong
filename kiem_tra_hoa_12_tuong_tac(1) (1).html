@@ -1,7 +1,23 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ôn tập Hóa học 12 — Kiểm tra trực tuyến</title>
-<style>
+<style>/* Tô màu câu trả lời đúng và sai */
+.statement.is-correct {
+    background: #e5f7ec;
+    border: 2px solid #16834a;
+    color: #126638;
+}
+
+.statement.is-wrong {
+    background: #fde8e8;
+    border: 2px solid #c53c3c;
+    color: #a52222;
+}
+
+.statement.is-correct label,
+.statement.is-wrong label {
+    font-weight: bold;
+}
 :root{--blue:#174a7e;--light:#eef4fb;--green:#16834a;--red:#c53c3c}
 *{box-sizing:border-box}body{margin:0;background:#f2f4f7;color:#202938;font:16px/1.55 Arial,sans-serif}
 header{background:linear-gradient(120deg,#12385f,#2166a2);color:#fff;padding:18px 16px;position:sticky;top:0;z-index:3;box-shadow:0 2px 10px #0002}
